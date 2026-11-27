@@ -1,0 +1,42 @@
+GREETING	hola buenos dias
+GREETING	buenas tardes como estas
+GREETING	hola necesito saludar
+FAREWELL	adios hasta luego
+FAREWELL	chao nos vemos
+FAREWELL	ya me voy hasta pronto
+THANKS	muchas gracias
+THANKS	te agradezco mucho
+THANKS	gracias muy amable
+HELP	necesito ayuda
+HELP	como puedes ayudarme
+HELP	que funciones tienes
+PRODUCT_SEARCH	busco celular nuevo
+PRODUCT_SEARCH	quiero comprar computador
+PRODUCT_SEARCH	muestrame accesorios disponibles
+PRODUCT_FILTER	tengo presupuesto maximo
+PRODUCT_FILTER	quiero bateria duradera
+PRODUCT_FILTER	necesito buena camara
+PRODUCT_PRICE	cuanto cuesta este equipo
+PRODUCT_PRICE	cual es el precio
+PRODUCT_PRICE	que valor tiene
+PRODUCT_DETAILS	dame mas detalles del producto
+PRODUCT_DETAILS	que especificaciones tiene este celular
+PRODUCT_DETAILS	tiene nfc o resistencia al agua
+PRODUCT_COMPARISON	compara estas opciones
+PRODUCT_COMPARISON	cual es la diferencia entre productos
+PRODUCT_COMPARISON	cual de los dos conviene mas
+PRODUCT_ALTERNATIVES	muestrame otra alternativa
+PRODUCT_ALTERNATIVES	hay otra opcion mas economica
+PRODUCT_ALTERNATIVES	tienes otro producto parecido
+WARRANTY_QUERY	como funciona la garantia
+WARRANTY_QUERY	que cubre la garantia
+WARRANTY_QUERY	puedo devolver producto defectuoso
+PAYMENT_QUERY	que medios de pago aceptan
+PAYMENT_QUERY	puedo pagar con tarjeta
+PAYMENT_QUERY	aceptan transferencia o cuotas
+SHIPPING_QUERY	cuanto tarda el envio
+SHIPPING_QUERY	tienen entrega a domicilio
+SHIPPING_QUERY	donde llega mi pedido
+TECHNICAL_SUPPORT	mi equipo no enciende
+TECHNICAL_SUPPORT	necesito soporte tecnico
+TECHNICAL_SUPPORT	el celular presenta una falla

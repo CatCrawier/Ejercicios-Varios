@@ -1,0 +1,135 @@
+﻿RESERVA|1|1|saludo|CORRECTO|Hola|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|1|2|celulares|CORRECTO|Quiero consultar celulares|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|1|3|precio|CORRECTO|¿Cuál es el precio de Lira?|Lira cuesta $820.000 COP en el catálogo de demostración.
+RESERVA|1|4|nfc|CORRECTO|¿Lira incluye NFC?|La ficha de Lira confirma NFC.
+RESERVA|1|5|compuesta|CORRECTO|¿Lira tiene 16 GB de RAM y NFC?|Sí. La ficha de Lira registra 16 GB de memoria RAM. La ficha de Lira confirma NFC.
+RESERVA|1|6|comparacion|CORRECTO|¿Vega tiene menos RAM que Lira?|Sí. Vega tiene 8 GB de memoria RAM y Lira tiene 16 GB. La diferencia es 8 GB.
+RESERVA|1|7|gracias|CORRECTO|Muchas gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|2|1|saludo|CORRECTO|Hola|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+RESERVA|2|2|presupuesto|CORRECTO|Tengo hasta 700000 pesos|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+RESERVA|2|3|filtrar_presupuesto|CORRECTO|Quiero consultar celulares|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|2|4|restriccion|CORRECTO|Necesito mínimo 8 GB de RAM|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|2|5|desconocido|CORRECTO|¿Nube tiene NFC?|No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|2|6|envio|CORRECTO|¿Hacen envíos?|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+RESERVA|2|7|gracias|CORRECTO|Muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+RESERVA|3|1|saludo|CORRECTO|Hola|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|3|2|celulares|CORRECTO|Quiero consultar celulares|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|3|3|pendiente|CORRECTO|¿Cuánto cuesta y tiene NFC?|Hay más de una opción mencionada. Dime el nombre o cuál de ellas quieres consultar.
+RESERVA|3|4|reanudar|CORRECTO|El segundo|Nube cuesta $690.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|3|5|correccion|CORRECTO|Perdón, me refería al primero|Vega cuesta $540.000 COP en el catálogo de demostración. La ficha indica que Vega no tiene NFC.
+RESERVA|3|6|ordinales|CORRECTO|Compara el primero con el segundo|Comparación del catálogo de demostración: • Vega: $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube: $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Vega cuesta $150.000 COP menos que Nube. memoria RAM: Vega tiene 8 GB y Nube tiene 12 GB. almacenamiento: Vega tiene 128 GB y Nube tiene 128 GB.
+RESERVA|3|7|fuera|CORRECTO|¿Cómo se siembra una planta?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+RESERVA|4|1|saludo|CORRECTO|Hola|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+RESERVA|4|2|computadores|CORRECTO|Busco un computador|Revisé el catálogo de demostración de Computadores y encontré estas opciones: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|4|3|presupuesto|CORRECTO|Tengo hasta 2 millones de pesos|Teniendo en cuenta lo que buscas, encontré estas opciones de Computadores en el catálogo de demostración: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+RESERVA|4|4|precio|CORRECTO|¿Cuánto cuesta Prado?|Prado cuesta $1.800.000 COP en el catálogo de demostración.
+RESERVA|4|5|ram|CORRECTO|¿Prado tiene 16 GB de RAM?|Sí. La ficha de Prado registra 16 GB de memoria RAM.
+RESERVA|4|6|comparacion_pc|CORRECTO|¿Prado tiene más RAM que Sierra?|Sí. Prado tiene 16 GB de memoria RAM y Sierra tiene 8 GB. La diferencia es 8 GB.
+RESERVA|4|7|gracias|CORRECTO|Muchas gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|5|1|saludo|CORRECTO|Buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+RESERVA|5|2|celulares|CORRECTO|Busco teléfonos|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|5|3|precio|CORRECTO|¿Cuánto vale Lira?|Lira cuesta $820.000 COP en el catálogo de demostración.
+RESERVA|5|4|nfc|CORRECTO|¿Lira tiene NFC?|La ficha de Lira confirma NFC.
+RESERVA|5|5|compuesta|CORRECTO|¿Lira incluye NFC y 16 GB de RAM?|Sí. La ficha de Lira registra 16 GB de memoria RAM. La ficha de Lira confirma NFC.
+RESERVA|5|6|comparacion|CORRECTO|¿Lira tiene más RAM que Vega?|Sí. Lira tiene 16 GB de memoria RAM y Vega tiene 8 GB. La diferencia es 8 GB.
+RESERVA|5|7|gracias|CORRECTO|Gracias por tu ayuda|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|6|1|saludo|CORRECTO|Buen día|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|6|2|presupuesto|CORRECTO|Mi presupuesto máximo es 700 mil pesos|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+RESERVA|6|3|filtrar_presupuesto|CORRECTO|Busco teléfonos|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|6|4|restriccion|CORRECTO|Busco al menos 8 GB de RAM|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|6|5|desconocido|CORRECTO|¿Incluye NFC Nube?|No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|6|6|envio|CORRECTO|¿Realizan envíos?|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+RESERVA|6|7|gracias|CORRECTO|Gracias por tu ayuda|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+RESERVA|7|1|saludo|CORRECTO|Buen día|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+RESERVA|7|2|celulares|CORRECTO|Busco teléfonos|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|7|3|pendiente|CORRECTO|¿Cuál es el precio y tiene NFC?|¿Te refieres al primero, al segundo o a otro producto de la lista?
+RESERVA|7|4|reanudar|CORRECTO|La segunda opción|Nube cuesta $690.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|7|5|correccion|CORRECTO|No, quería el primero|Vega cuesta $540.000 COP en el catálogo de demostración. La ficha indica que Vega no tiene NFC.
+RESERVA|7|6|ordinales|CORRECTO|Compara el primero y el segundo|Comparación del catálogo de demostración: • Vega: $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube: $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Vega cuesta $150.000 COP menos que Nube. memoria RAM: Vega tiene 8 GB y Nube tiene 12 GB. almacenamiento: Vega tiene 128 GB y Nube tiene 128 GB.
+RESERVA|7|7|fuera|CORRECTO|¿Cómo preparo una sopa?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+RESERVA|8|1|saludo|CORRECTO|Buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+RESERVA|8|2|computadores|CORRECTO|Quiero consultar computadores|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|8|3|presupuesto|CORRECTO|Mi presupuesto máximo es 2000000 pesos|Teniendo en cuenta lo que buscas, encontré estas opciones de Computadores en el catálogo de demostración: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+RESERVA|8|4|precio|CORRECTO|¿Qué precio tiene Prado?|Prado cuesta $1.800.000 COP en el catálogo de demostración.
+RESERVA|8|5|ram|CORRECTO|¿Tiene Prado 16 GB de RAM?|Sí. La ficha de Prado registra 16 GB de memoria RAM.
+RESERVA|8|6|comparacion_pc|CORRECTO|¿Sierra tiene menos RAM que Prado?|Sí. Sierra tiene 8 GB de memoria RAM y Prado tiene 16 GB. La diferencia es 8 GB.
+RESERVA|8|7|gracias|CORRECTO|Gracias por tu ayuda|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|9|1|saludo|CORRECTO|Hola, buenas|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|9|2|celulares|CORRECTO|Estoy buscando un celular|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|9|3|precio|CORRECTO|¿Cuánto cuesta Lira?|Lira cuesta $820.000 COP en el catálogo de demostración.
+RESERVA|9|4|nfc|CORRECTO|¿Tiene NFC Lira?|La ficha de Lira confirma NFC.
+RESERVA|9|5|compuesta|CORRECTO|¿Tiene Lira 16 GB de RAM y NFC?|Sí. La ficha de Lira registra 16 GB de memoria RAM. La ficha de Lira confirma NFC.
+RESERVA|9|6|comparacion|CORRECTO|¿Vega cuesta menos que Lira?|Sí. Vega cuesta $540.000 COP y Lira cuesta $820.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+RESERVA|9|7|gracias|CORRECTO|De acuerdo, gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|10|1|saludo|CORRECTO|Hola, buenas|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|10|2|presupuesto|CORRECTO|Cuento con 700 mil pesos|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+RESERVA|10|3|filtrar_presupuesto|CORRECTO|Estoy buscando un celular|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|10|4|restriccion|CORRECTO|Quiero como mínimo 8 GB de RAM|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|10|5|desconocido|CORRECTO|¿Nube cuenta con NFC?|No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|10|6|envio|CORRECTO|¿Tienen servicio de envío?|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+RESERVA|10|7|gracias|CORRECTO|De acuerdo, gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|11|1|saludo|CORRECTO|Hola, buenas|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+RESERVA|11|2|celulares|CORRECTO|Estoy buscando un celular|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|11|3|pendiente|CORRECTO|¿Qué precio tiene y dispone de NFC?|Hay más de una opción mencionada. Dime el nombre o cuál de ellas quieres consultar.
+RESERVA|11|4|reanudar|CORRECTO|El segundo producto|Nube cuesta $690.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|11|5|correccion|CORRECTO|Quería decir el primero|Vega cuesta $540.000 COP en el catálogo de demostración. La ficha indica que Vega no tiene NFC.
+RESERVA|11|6|ordinales|CORRECTO|¿El primero cuesta menos que el segundo?|Sí. Vega cuesta $540.000 COP y Nube cuesta $690.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+RESERVA|11|7|fuera|CORRECTO|¿Quién escribió una novela?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+RESERVA|12|1|saludo|CORRECTO|Hola, buenas|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+RESERVA|12|2|computadores|CORRECTO|Muéstrame computadores|Teniendo en cuenta lo que buscas, encontré estas opciones de Computadores en el catálogo de demostración: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|12|3|presupuesto|CORRECTO|Puedo gastar hasta 2 millones|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+RESERVA|12|4|precio|CORRECTO|¿Cuánto vale Prado?|Prado cuesta $1.800.000 COP en el catálogo de demostración.
+RESERVA|12|5|ram|CORRECTO|¿Prado incluye 16 GB de RAM?|Sí. La ficha de Prado registra 16 GB de memoria RAM.
+RESERVA|12|6|comparacion_pc|CORRECTO|Compara Prado con Sierra|Comparación del catálogo de demostración: • Prado: $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. • Sierra: $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. Sierra cuesta $500.000 COP menos que Prado. memoria RAM: Prado tiene 16 GB y Sierra tiene 8 GB. almacenamiento: Prado tiene 512 GB y Sierra tiene 256 GB.
+RESERVA|12|7|gracias|CORRECTO|De acuerdo, gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+RESERVA|13|1|saludo|CORRECTO|Buenas tardes|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|13|2|celulares|CORRECTO|Muéstrame celulares disponibles|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|13|3|precio|CORRECTO|¿Qué precio tiene Lira?|Lira cuesta $820.000 COP en el catálogo de demostración.
+RESERVA|13|4|nfc|CORRECTO|¿Lira cuenta con NFC?|La ficha de Lira confirma NFC.
+RESERVA|13|5|compuesta|CORRECTO|¿Lira cuenta con 16 GB de RAM y NFC?|Sí. La ficha de Lira registra 16 GB de memoria RAM. La ficha de Lira confirma NFC.
+RESERVA|13|6|comparacion|CORRECTO|¿Lira cuesta más que Vega?|Sí. Lira cuesta $820.000 COP y Vega cuesta $540.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+RESERVA|13|7|gracias|CORRECTO|Muy amable, gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+RESERVA|14|1|saludo|CORRECTO|Buenas tardes|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+RESERVA|14|2|presupuesto|CORRECTO|El tope es 700000 pesos|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+RESERVA|14|3|filtrar_presupuesto|CORRECTO|Muéstrame celulares disponibles|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|14|4|restriccion|CORRECTO|Necesito al menos 8 GB de RAM|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+RESERVA|14|5|desconocido|CORRECTO|¿Tiene NFC Nube?|No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|14|6|envio|CORRECTO|¿Cómo son los envíos?|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+RESERVA|14|7|gracias|CORRECTO|Muy amable, gracias|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+RESERVA|15|1|saludo|CORRECTO|Buenas tardes|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+RESERVA|15|2|celulares|CORRECTO|Muéstrame celulares disponibles|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Vega — $540.000 COP. 8 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nube — $690.000 COP. 12 GB de RAM. 128 GB de almacenamiento. • Lira — $820.000 COP. 16 GB de RAM. Incluye NFC. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|15|3|pendiente|CORRECTO|¿Cuánto vale y tiene NFC?|Hay más de una opción mencionada. Dime el nombre o cuál de ellas quieres consultar.
+RESERVA|15|4|reanudar|CORRECTO|La segunda alternativa|Nube cuesta $690.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nube con los datos de la ficha.
+RESERVA|15|5|correccion|CORRECTO|No, me refiero al primer producto|Vega cuesta $540.000 COP en el catálogo de demostración. La ficha indica que Vega no tiene NFC.
+RESERVA|15|6|ordinales|CORRECTO|¿El segundo tiene más RAM que el primero?|Sí. Nube tiene 12 GB de memoria RAM y Vega tiene 8 GB. La diferencia es 4 GB.
+RESERVA|15|7|fuera|CORRECTO|¿Cómo pinto una pared?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+RESERVA|16|1|saludo|CORRECTO|Buenas tardes|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+RESERVA|16|2|computadores|CORRECTO|Necesito un computador|Revisé el catálogo de demostración de Computadores y encontré estas opciones: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+RESERVA|16|3|presupuesto|CORRECTO|Tengo 2000000 pesos de presupuesto|Teniendo en cuenta lo que buscas, encontré estas opciones de Computadores en el catálogo de demostración: • Sierra — $1.300.000 COP. 8 GB de RAM. SSD de 256 GB. • Prado — $1.800.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+RESERVA|16|4|precio|CORRECTO|¿Cuál es el precio de Prado?|Prado cuesta $1.800.000 COP en el catálogo de demostración.
+RESERVA|16|5|ram|CORRECTO|¿Son 16 GB de RAM en Prado?|Sí. La ficha de Prado registra 16 GB de memoria RAM.
+RESERVA|16|6|comparacion_pc|CORRECTO|¿Prado cuesta más que Sierra?|Sí. Prado cuesta $1.800.000 COP y Sierra cuesta $1.300.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+RESERVA|16|7|gracias|CORRECTO|Muy amable, gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+METRICA|saludo|16|16
+METRICA|celulares|8|8
+METRICA|precio|8|8
+METRICA|nfc|4|4
+METRICA|compuesta|4|4
+METRICA|comparacion|4|4
+METRICA|gracias|12|12
+METRICA|presupuesto|8|8
+METRICA|filtrar_presupuesto|4|4
+METRICA|restriccion|4|4
+METRICA|desconocido|4|4
+METRICA|envio|4|4
+METRICA|pendiente|4|4
+METRICA|reanudar|4|4
+METRICA|correccion|4|4
+METRICA|ordinales|4|4
+METRICA|fuera|4|4
+METRICA|computadores|4|4
+METRICA|ram|4|4
+METRICA|comparacion_pc|4|4
+ERRORES_FACTUALES|0
+TIEMPO|consultas=112|catalogo=5|media_ms=1.3857089285714286|mediana_ms=1.0899|p95_ms=2.4473
+

@@ -1,0 +1,127 @@
+﻿FINAL|1|1|saludo|CORRECTO|Hola, buenos días|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+FINAL|1|2|busqueda|CORRECTO|Quiero ver teléfonos|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|1|3|producto|CORRECTO|¿Cuánto vale Gama?|Gama cuesta $760.000 COP en el catálogo de demostración.
+FINAL|1|4|producto|CORRECTO|¿Incluye NFC Gama?|La ficha de Gama confirma NFC.
+FINAL|1|5|compuesta|CORRECTO|¿Gama tiene 12 GB de RAM y NFC?|Sí. La ficha de Gama registra 12 GB de memoria RAM. La ficha de Gama confirma NFC.
+FINAL|1|6|referencia|CORRECTO|¿Solara tiene menos RAM que Gama?|Sí. Solara tiene 6 GB de memoria RAM y Gama tiene 12 GB. La diferencia es 6 GB.
+FINAL|1|7|agradecimiento|CORRECTO|Muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|2|1|saludo|CORRECTO|Hola, buenos días|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+FINAL|2|2|presupuesto|CORRECTO|Puedo gastar hasta 700000 pesos|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+FINAL|2|3|restricciones|CORRECTO|Quiero ver teléfonos|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+FINAL|2|4|restricciones|CORRECTO|Necesito al menos 8 GB de RAM|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Es la opción que mejor coincide con los datos disponibles. ¿Quieres revisar sus detalles?
+FINAL|2|5|desconocido|CORRECTO|¿Nix tiene NFC?|No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|2|6|contexto|CORRECTO|¿Realizan envíos?|Para ubicar lo que necesitas, dime el producto o el tema que quieres revisar. También puedo comparar opciones del catálogo.
+FINAL|2|7|agradecimiento|CORRECTO|Muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|3|1|saludo|CORRECTO|Hola, buenos días|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+FINAL|3|2|busqueda|CORRECTO|Quiero ver teléfonos|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|3|3|pendiente|CORRECTO|¿Cuánto cuesta y tiene NFC?|¿Te refieres al primero, al segundo o a otro producto de la lista?
+FINAL|3|4|compuesta|CORRECTO|La segunda opción|Nix cuesta $630.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|3|5|referencia|CORRECTO|Me refería a la primera opción|Solara cuesta $480.000 COP en el catálogo de demostración. La ficha indica que Solara no tiene NFC.
+FINAL|3|6|referencia|CORRECTO|Compara el primero y el segundo|Comparación del catálogo de demostración: • Solara: $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix: $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Solara cuesta $150.000 COP menos que Nix. memoria RAM: Solara tiene 6 GB y Nix tiene 8 GB. almacenamiento: Solara tiene 128 GB y Nix tiene 128 GB.
+FINAL|3|7|fuera|CORRECTO|¿Cómo se hornea pan?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+FINAL|4|1|saludo|CORRECTO|Hola, buenos días|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+FINAL|4|2|busqueda|CORRECTO|Busco un computador|Revisé el catálogo de demostración de Computadores y encontré estas opciones: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|4|3|presupuesto|CORRECTO|Tengo hasta 2 millones de pesos|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+FINAL|4|4|producto|CORRECTO|¿Cuánto cuesta Oficio?|Oficio cuesta $1.700.000 COP en el catálogo de demostración.
+FINAL|4|5|producto|CORRECTO|¿Oficio tiene 16 GB de RAM?|Sí. La ficha de Oficio registra 16 GB de memoria RAM.
+FINAL|4|6|referencia|CORRECTO|¿Oficio tiene más RAM que Viaje?|Sí. Oficio tiene 16 GB de memoria RAM y Viaje tiene 8 GB. La diferencia es 8 GB.
+FINAL|4|7|agradecimiento|CORRECTO|Muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|5|1|saludo|CORRECTO|Muy buen día|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+FINAL|5|2|busqueda|CORRECTO|Busco un celular|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|5|3|producto|CORRECTO|¿Cuál es el precio de Gama?|Gama cuesta $760.000 COP en el catálogo de demostración.
+FINAL|5|4|producto|CORRECTO|¿Gama tiene NFC?|La ficha de Gama confirma NFC.
+FINAL|5|5|compuesta|CORRECTO|¿Gama incluye NFC y 12 GB de RAM?|Sí. La ficha de Gama registra 12 GB de memoria RAM. La ficha de Gama confirma NFC.
+FINAL|5|6|referencia|CORRECTO|¿Gama tiene más RAM que Solara?|Sí. Gama tiene 12 GB de memoria RAM y Solara tiene 6 GB. La diferencia es 6 GB.
+FINAL|5|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|6|1|saludo|CORRECTO|Muy buen día|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+FINAL|6|2|presupuesto|CORRECTO|Mi límite es 700 mil pesos|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+FINAL|6|3|restricciones|CORRECTO|Busco un celular|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+FINAL|6|4|restricciones|CORRECTO|Busco mínimo 8 GB de RAM|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Es la opción que mejor coincide con los datos disponibles. ¿Quieres revisar sus detalles?
+FINAL|6|5|desconocido|CORRECTO|¿Nix incluye NFC?|No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|6|6|contexto|CORRECTO|¿Tienen envíos?|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+FINAL|6|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|7|1|saludo|CORRECTO|Muy buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+FINAL|7|2|busqueda|CORRECTO|Busco un celular|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|7|3|pendiente|CORRECTO|¿Qué precio tiene y trae NFC?|¿Te refieres al primero, al segundo o a otro producto de la lista?
+FINAL|7|4|compuesta|CORRECTO|El segundo|Nix cuesta $630.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|7|5|referencia|CORRECTO|Perdón, quería el primero|Solara cuesta $480.000 COP en el catálogo de demostración. La ficha indica que Solara no tiene NFC.
+FINAL|7|6|referencia|CORRECTO|¿El primero cuesta menos que el segundo?|Sí. Solara cuesta $480.000 COP y Nix cuesta $630.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+FINAL|7|7|fuera|NO_RESUELTO|¿Qué es un volcán?|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+FINAL|8|1|saludo|CORRECTO|Muy buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+FINAL|8|2|busqueda|CORRECTO|Necesito un computador|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|8|3|presupuesto|CORRECTO|Mi máximo es 2000000 pesos|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+FINAL|8|4|producto|CORRECTO|¿Qué precio tiene Oficio?|Oficio cuesta $1.700.000 COP en el catálogo de demostración.
+FINAL|8|5|producto|CORRECTO|¿Tiene Oficio 16 GB de RAM?|Sí. La ficha de Oficio registra 16 GB de memoria RAM.
+FINAL|8|6|referencia|CORRECTO|¿Viaje tiene menos RAM que Oficio?|Sí. Viaje tiene 8 GB de memoria RAM y Oficio tiene 16 GB. La diferencia es 8 GB.
+FINAL|8|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|9|1|saludo|CORRECTO|Buenas tardes|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+FINAL|9|2|busqueda|CORRECTO|Muéstrame celulares|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|9|3|producto|CORRECTO|¿Qué precio tiene Gama?|Gama cuesta $760.000 COP en el catálogo de demostración.
+FINAL|9|4|producto|CORRECTO|¿Tiene NFC Gama?|La ficha de Gama confirma NFC.
+FINAL|9|5|compuesta|CORRECTO|¿Tiene Gama 12 GB de RAM y NFC?|Sí. La ficha de Gama registra 12 GB de memoria RAM. La ficha de Gama confirma NFC.
+FINAL|9|6|referencia|CORRECTO|¿Solara cuesta menos que Gama?|Sí. Solara cuesta $480.000 COP y Gama cuesta $760.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+FINAL|9|7|agradecimiento|CORRECTO|Listo, gracias|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+FINAL|10|1|saludo|CORRECTO|Buenas tardes|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+FINAL|10|2|presupuesto|CORRECTO|Tengo 700000 pesos de presupuesto|Para ubicar lo que necesitas, dime el producto o el tema que quieres revisar. También puedo comparar opciones del catálogo.
+FINAL|10|3|restricciones|CORRECTO|Muéstrame celulares|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+FINAL|10|4|restricciones|CORRECTO|Quiero como mínimo 8 GB de RAM|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Encontré una opción que coincide. ¿Quieres que te cuente sus características?
+FINAL|10|5|desconocido|CORRECTO|¿Tiene NFC Nix?|No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|10|6|contexto|CORRECTO|¿Cómo son los envíos?|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+FINAL|10|7|agradecimiento|CORRECTO|Listo, gracias|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+FINAL|11|1|saludo|CORRECTO|Buenas tardes|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+FINAL|11|2|busqueda|CORRECTO|Muéstrame celulares|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|11|3|pendiente|CORRECTO|¿Cuánto vale y dispone de NFC?|¿De cuál producto quieres saber? En la conversación aparecen varias opciones.
+FINAL|11|4|compuesta|CORRECTO|La segunda alternativa|Nix cuesta $630.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|11|5|referencia|CORRECTO|No, prefería el primero|Solara cuesta $480.000 COP en el catálogo de demostración. La ficha indica que Solara no tiene NFC.
+FINAL|11|6|referencia|CORRECTO|¿El segundo tiene más RAM que el primero?|Sí. Nix tiene 8 GB de memoria RAM y Solara tiene 6 GB. La diferencia es 2 GB.
+FINAL|11|7|fuera|CORRECTO|¿Quién escribió una novela?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+FINAL|12|1|saludo|CORRECTO|Buenas tardes|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+FINAL|12|2|busqueda|CORRECTO|Muéstrame computadores|Revisé el catálogo de demostración de Computadores y encontré estas opciones: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|12|3|presupuesto|CORRECTO|El presupuesto es 2 millones|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+FINAL|12|4|producto|CORRECTO|¿Cuánto vale Oficio?|Oficio cuesta $1.700.000 COP en el catálogo de demostración.
+FINAL|12|5|producto|CORRECTO|¿Oficio incluye 16 GB de RAM?|Sí. La ficha de Oficio registra 16 GB de memoria RAM.
+FINAL|12|6|referencia|CORRECTO|Compara Oficio con Viaje|Comparación del catálogo de demostración: • Oficio: $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. • Viaje: $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. Viaje cuesta $450.000 COP menos que Oficio. memoria RAM: Oficio tiene 16 GB y Viaje tiene 8 GB. almacenamiento: Oficio tiene 512 GB y Viaje tiene 256 GB.
+FINAL|12|7|agradecimiento|CORRECTO|Listo, gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+FINAL|13|1|saludo|CORRECTO|Hola, buenas|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+FINAL|13|2|busqueda|CORRECTO|Necesito un teléfono|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|13|3|producto|CORRECTO|¿Cuánto cuesta Gama?|Gama cuesta $760.000 COP en el catálogo de demostración.
+FINAL|13|4|producto|CORRECTO|¿Gama cuenta con NFC?|La ficha de Gama confirma NFC.
+FINAL|13|5|compuesta|CORRECTO|¿Gama cuenta con 12 GB de RAM y NFC?|Sí. La ficha de Gama registra 12 GB de memoria RAM. La ficha de Gama confirma NFC.
+FINAL|13|6|referencia|CORRECTO|¿Gama cuesta más que Solara?|Sí. Gama cuesta $760.000 COP y Solara cuesta $480.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+FINAL|13|7|agradecimiento|CORRECTO|Te agradezco|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+FINAL|14|1|saludo|CORRECTO|Hola, buenas|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+FINAL|14|2|presupuesto|CORRECTO|Mi máximo es de 700 mil pesos|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+FINAL|14|3|restricciones|CORRECTO|Necesito un teléfono|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+FINAL|14|4|restricciones|CORRECTO|Necesito 8 GB de RAM como mínimo|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Encontré una opción que coincide. ¿Quieres que te cuente sus características?
+FINAL|14|5|desconocido|CORRECTO|¿Nix cuenta con NFC?|No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|14|6|contexto|CORRECTO|¿Hacen envíos?|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+FINAL|14|7|agradecimiento|CORRECTO|Te agradezco|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+FINAL|15|1|saludo|CORRECTO|Hola, buenas|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+FINAL|15|2|busqueda|CORRECTO|Necesito un teléfono|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Solara — $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix — $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. • Gama — $760.000 COP. 12 GB de RAM. NFC incluido. 256 GB de almacenamiento. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|15|3|pendiente|CORRECTO|¿Qué precio tiene y tiene NFC?|¿De cuál producto quieres saber? En la conversación aparecen varias opciones.
+FINAL|15|4|compuesta|CORRECTO|El segundo producto|Nix cuesta $630.000 COP en el catálogo de demostración. No puedo confirmar NFC para Nix con los datos de la ficha.
+FINAL|15|5|referencia|CORRECTO|En realidad, me refería al primero|Solara cuesta $480.000 COP en el catálogo de demostración. La ficha indica que Solara no tiene NFC.
+FINAL|15|6|referencia|CORRECTO|Compara el primero con el segundo|Comparación del catálogo de demostración: • Solara: $480.000 COP. 6 GB de RAM. Sin NFC. 128 GB de almacenamiento. • Nix: $630.000 COP. 8 GB de RAM. 128 GB de almacenamiento. Solara cuesta $150.000 COP menos que Nix. memoria RAM: Solara tiene 6 GB y Nix tiene 8 GB. almacenamiento: Solara tiene 128 GB y Nix tiene 128 GB.
+FINAL|15|7|fuera|CORRECTO|¿Cómo se planta un árbol?|No tengo información para responder esa pregunta. Puedo seguir revisando celulares; dime si quieres ajustar el presupuesto, agregar una característica o consultar un producto.
+FINAL|16|1|saludo|CORRECTO|Hola, buenas|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+FINAL|16|2|busqueda|CORRECTO|Quiero ver computadores|Revisé el catálogo de demostración de Computadores y encontré estas opciones: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+FINAL|16|3|presupuesto|CORRECTO|Tengo 2 millones de presupuesto|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Viaje — $1.250.000 COP. 8 GB de RAM. SSD de 256 GB. • Oficio — $1.700.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+FINAL|16|4|producto|CORRECTO|¿Cuál es el precio de Oficio?|Oficio cuesta $1.700.000 COP en el catálogo de demostración.
+FINAL|16|5|producto|CORRECTO|¿Oficio cuenta con 16 GB de RAM?|Sí. La ficha de Oficio registra 16 GB de memoria RAM.
+FINAL|16|6|referencia|CORRECTO|¿Oficio cuesta más que Viaje?|Sí. Oficio cuesta $1.700.000 COP y Viaje cuesta $1.250.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+FINAL|16|7|agradecimiento|CORRECTO|Te agradezco|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+METRICA|saludo|16|16
+METRICA|busqueda|12|12
+METRICA|producto|16|16
+METRICA|compuesta|8|8
+METRICA|referencia|16|16
+METRICA|agradecimiento|12|12
+METRICA|presupuesto|8|8
+METRICA|restricciones|8|8
+METRICA|desconocido|4|4
+METRICA|contexto|4|4
+METRICA|pendiente|4|4
+METRICA|fuera|3|4
+ERRORES_FACTUALES|0
+TIEMPO|consultas=112|catalogo=5|media_ms=4.307559821428572|mediana_ms=2.6617|p95_ms=15.0091
+

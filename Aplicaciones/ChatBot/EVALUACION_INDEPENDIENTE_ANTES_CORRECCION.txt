@@ -1,0 +1,144 @@
+﻿INDEPENDIENTE|1|1|saludo|CORRECTO|Hola, buen día|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+INDEPENDIENTE|1|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|1|3|precio|CORRECTO|¿Qué precio tiene Loto?|Loto cuesta $450.000 COP en el catálogo de demostración.
+INDEPENDIENTE|1|4|ausencia|CORRECTO|¿Loto cuenta con NFC?|La ficha indica que Loto no tiene NFC.
+INDEPENDIENTE|1|5|compuesta|CORRECTO|¿Loto tiene 8 GB de RAM y Bluetooth?|Sí. La ficha de Loto registra 8 GB de memoria RAM. La ficha de Loto confirma Bluetooth.
+INDEPENDIENTE|1|6|agradecimiento|CORRECTO|Listo, muchas gracias|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+INDEPENDIENTE|1|7|fuera|PARCIAL|¿Cuál es la capital de Marte?|Puedo seguir revisando celulares. ¿Quieres ajustar el presupuesto, agregar una característica o consultar un producto de la lista?
+INDEPENDIENTE|2|1|saludo|CORRECTO|Hola, buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+INDEPENDIENTE|2|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|2|3|pendiente|ACLARACION_JUSTIFICADA|¿Cuánto cuesta y tiene Bluetooth?|¿De cuál producto quieres saber? En la conversación aparecen varias opciones.
+INDEPENDIENTE|2|4|reanudar|CORRECTO|La segunda opción|Pulsar cuesta $600.000 COP en el catálogo de demostración. No puedo confirmar Bluetooth para Pulsar con los datos de la ficha.
+INDEPENDIENTE|2|5|seleccion_cantidad|CORRECTO|¿Cuánta RAM tiene?|La ficha de Pulsar registra 12 GB de memoria RAM.
+INDEPENDIENTE|2|6|precio|CORRECTO|¿Cuál es el precio de Onda?|Onda cuesta $750.000 COP en el catálogo de demostración.
+INDEPENDIENTE|2|7|agradecimiento|CORRECTO|Listo, muchas gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+INDEPENDIENTE|3|1|saludo|CORRECTO|Hola, buen día|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+INDEPENDIENTE|3|2|presupuesto|CORRECTO|Mi presupuesto máximo es de 700 mil pesos|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+INDEPENDIENTE|3|3|presupuesto_celulares|CORRECTO|Busco celulares|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+INDEPENDIENTE|3|4|envio_presupuesto|CORRECTO|¿Hacen envíos?|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+INDEPENDIENTE|3|5|desconocido|DESCONOCIDO_CORRECTO|¿Pulsar tiene NFC?|No puedo confirmar NFC para Pulsar con los datos de la ficha.
+INDEPENDIENTE|3|6|precio|CORRECTO|¿Qué precio tiene Pulsar?|Pulsar cuesta $600.000 COP en el catálogo de demostración.
+INDEPENDIENTE|3|7|agradecimiento|CORRECTO|Listo, muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+INDEPENDIENTE|4|1|saludo|CORRECTO|Hola, buen día|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+INDEPENDIENTE|4|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|4|3|requisito|CORRECTO|Necesito como mínimo 16 GB de RAM|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Es la opción que mejor coincide con los datos disponibles. ¿Quieres revisar sus detalles?
+INDEPENDIENTE|4|4|filtrado|CORRECTO|Tengo un máximo de 900000 pesos|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Es la opción que mejor coincide con los datos disponibles. ¿Quieres revisar sus detalles?
+INDEPENDIENTE|4|5|presencia|CORRECTO|¿Onda dispone de NFC?|La ficha de Onda confirma NFC.
+INDEPENDIENTE|4|6|precio_y_caracteristica|CORRECTO|¿Cuánto cuesta Onda y tiene NFC?|Onda cuesta $750.000 COP en el catálogo de demostración. La ficha de Onda confirma NFC.
+INDEPENDIENTE|4|7|agradecimiento|CORRECTO|Listo, muchas gracias|Para eso estoy. ¿Te ayudo con algo más de la tienda?
+INDEPENDIENTE|5|1|saludo|CORRECTO|Hola, buen día|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+INDEPENDIENTE|5|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|5|3|comparar_ram|CORRECTO|¿Loto tiene menos RAM que Onda?|Sí. Loto tiene 8 GB de memoria RAM y Onda tiene 16 GB. La diferencia es 8 GB.
+INDEPENDIENTE|5|4|comparar_precio|CORRECTO|¿Onda cuesta más que Loto?|Sí. Onda cuesta $750.000 COP y Loto cuesta $450.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+INDEPENDIENTE|5|5|comparar|PARCIAL|Compara Loto con Onda|Comparación del catálogo de demostración: • Loto: $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Onda: $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Loto cuesta $300.000 COP menos que Onda. memoria RAM: Loto tiene 8 GB y Onda tiene 16 GB. batería: Loto tiene 4500 mAh y Onda tiene 6000 mAh.
+INDEPENDIENTE|5|6|comparar_ordinal|CORRECTO|¿El primero tiene menos RAM que el segundo?|Sí. Loto tiene 8 GB de memoria RAM y Onda tiene 16 GB. La diferencia es 8 GB.
+INDEPENDIENTE|5|7|agradecimiento|CORRECTO|Listo, muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+INDEPENDIENTE|6|1|saludo|CORRECTO|Hola, buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+INDEPENDIENTE|6|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|6|3|precio_ordinal|CORRECTO|¿Cuánto cuesta el segundo?|Pulsar cuesta $600.000 COP en el catálogo de demostración.
+INDEPENDIENTE|6|4|reparacion|CORRECTO|Perdón, me refería al primero|Loto cuesta $450.000 COP en el catálogo de demostración.
+INDEPENDIENTE|6|5|precio_y_caracteristica|CORRECTO|¿Onda tiene NFC y cuánto vale?|La ficha de Onda confirma NFC.  Onda cuesta $750.000 COP en el catálogo de demostración.
+INDEPENDIENTE|6|6|desconocido|DESCONOCIDO_CORRECTO|¿Pulsar tiene Bluetooth?|No puedo confirmar Bluetooth para Pulsar con los datos de la ficha.
+INDEPENDIENTE|6|7|agradecimiento|CORRECTO|Listo, muchas gracias|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+INDEPENDIENTE|7|1|saludo|CORRECTO|Hola, buen día|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+INDEPENDIENTE|7|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|7|3|desconocido|DESCONOCIDO_CORRECTO|¿Pulsar cuenta con NFC?|No puedo confirmar NFC para Pulsar con los datos de la ficha.
+INDEPENDIENTE|7|4|desconocido|DESCONOCIDO_CORRECTO|¿Pulsar incluye Bluetooth?|No puedo confirmar Bluetooth para Pulsar con los datos de la ficha.
+INDEPENDIENTE|7|5|cantidad|CORRECTO|¿Cuánto almacenamiento tiene Onda?|La ficha de Onda registra 256 GB de almacenamiento.
+INDEPENDIENTE|7|6|cantidad|CORRECTO|¿Cuántos mAh tiene Loto?|La ficha de Loto registra 4500 mAh de batería.
+INDEPENDIENTE|7|7|fuera|PARCIAL|¿Cuál es la capital de Marte?|Puedo seguir revisando celulares. ¿Quieres ajustar el presupuesto, agregar una característica o consultar un producto de la lista?
+INDEPENDIENTE|8|1|saludo|CORRECTO|Hola, buen día|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+INDEPENDIENTE|8|2|buscar_celulares|CORRECTO|Estoy buscando un teléfono|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|8|3|buscar_computadores|CORRECTO|Ahora busco un computador|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Nimbo — $1.200.000 COP. 8 GB de RAM. SSD de 256 GB. • Atlas — $1.900.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|8|4|presupuesto|CORRECTO|Mi presupuesto máximo es 2000000 pesos|Teniendo en cuenta lo que buscas, encontré estas opciones de Computadores en el catálogo de demostración: • Nimbo — $1.200.000 COP. 8 GB de RAM. SSD de 256 GB. • Atlas — $1.900.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+INDEPENDIENTE|8|5|precio|CORRECTO|¿Cuánto cuesta Atlas?|Atlas cuesta $1.900.000 COP en el catálogo de demostración.
+INDEPENDIENTE|8|6|comparar_ram|CORRECTO|¿Atlas tiene más RAM que Nimbo?|Sí. Atlas tiene 16 GB de memoria RAM y Nimbo tiene 8 GB. La diferencia es 8 GB.
+INDEPENDIENTE|8|7|agradecimiento|CORRECTO|Listo, muchas gracias|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+INDEPENDIENTE|9|1|saludo|CORRECTO|Buenas tardes|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+INDEPENDIENTE|9|2|buscar_celulares|CORRECTO|Quiero ver celulares|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|9|3|precio|CORRECTO|¿Cuánto vale Loto?|Loto cuesta $450.000 COP en el catálogo de demostración.
+INDEPENDIENTE|9|4|ausencia|CORRECTO|¿Loto incluye NFC?|La ficha indica que Loto no tiene NFC.
+INDEPENDIENTE|9|5|compuesta|CORRECTO|¿Loto incluye 8 GB de RAM y Bluetooth?|Sí. La ficha de Loto registra 8 GB de memoria RAM. La ficha de Loto confirma Bluetooth.
+INDEPENDIENTE|9|6|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+INDEPENDIENTE|9|7|fuera|PARCIAL|¿Cómo se cocina el arroz?|Puedo seguir revisando celulares. ¿Quieres ajustar el presupuesto, agregar una característica o consultar un producto de la lista?
+INDEPENDIENTE|10|1|saludo|CORRECTO|Buenas tardes|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+INDEPENDIENTE|10|2|buscar_celulares|CORRECTO|Quiero ver celulares|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|10|3|pendiente|ACLARACION_JUSTIFICADA|¿Qué precio tiene y trae Bluetooth?|¿Te refieres al primero, al segundo o a otro producto de la lista?
+INDEPENDIENTE|10|4|reanudar|CORRECTO|El segundo|Pulsar cuesta $600.000 COP en el catálogo de demostración. No puedo confirmar Bluetooth para Pulsar con los datos de la ficha.
+INDEPENDIENTE|10|5|seleccion_cantidad|CORRECTO|¿Cuántos GB de RAM tiene?|La ficha de Pulsar registra 12 GB de memoria RAM.
+INDEPENDIENTE|10|6|precio|CORRECTO|¿Cuánto cuesta Onda?|Onda cuesta $750.000 COP en el catálogo de demostración.
+INDEPENDIENTE|10|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+INDEPENDIENTE|11|1|saludo|CORRECTO|Buenas tardes|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+INDEPENDIENTE|11|2|presupuesto|CORRECTO|Tengo hasta 700000 pesos|¿Qué quieres resolver exactamente? Si me das el producto o el tema, reviso la información disponible.
+INDEPENDIENTE|11|3|presupuesto_celulares|CORRECTO|Quiero ver un teléfono|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $700.000 COP. ¿Quieres comparar dos?
+INDEPENDIENTE|11|4|envio_presupuesto|CORRECTO|¿Cómo son los envíos?|¿Me cuentas un poco más? Puedo ayudarte con celulares, computadores, accesorios, pagos, garantía o soporte.
+INDEPENDIENTE|11|5|desconocido|DESCONOCIDO_CORRECTO|¿Pulsar incluye NFC?|No puedo confirmar NFC para Pulsar con los datos de la ficha.
+INDEPENDIENTE|11|6|precio|CORRECTO|¿Cuánto vale Pulsar?|Pulsar cuesta $600.000 COP en el catálogo de demostración.
+INDEPENDIENTE|11|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+INDEPENDIENTE|12|1|saludo|CORRECTO|Buenas tardes|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+INDEPENDIENTE|12|2|buscar_celulares|CORRECTO|Quiero ver celulares|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|12|3|requisito|CORRECTO|Busco al menos 16 GB de RAM|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Encontré una opción que coincide. ¿Quieres que te cuente sus características?
+INDEPENDIENTE|12|4|filtrado|CORRECTO|Mi presupuesto es hasta 900 mil pesos|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Encontré una opción que coincide. ¿Quieres que te cuente sus características?
+INDEPENDIENTE|12|5|presencia|CORRECTO|¿Onda tiene NFC?|La ficha de Onda confirma NFC.
+INDEPENDIENTE|12|6|precio_y_caracteristica|CORRECTO|¿Qué precio tiene Onda y cuenta con NFC?|Onda cuesta $750.000 COP en el catálogo de demostración. La ficha de Onda confirma NFC.
+INDEPENDIENTE|12|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+INDEPENDIENTE|13|1|saludo|CORRECTO|Buenas tardes|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+INDEPENDIENTE|13|2|buscar_celulares|CORRECTO|Quiero ver celulares|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|13|3|comparar_ram|CORRECTO|¿Onda tiene más RAM que Loto?|Sí. Onda tiene 16 GB de memoria RAM y Loto tiene 8 GB. La diferencia es 8 GB.
+INDEPENDIENTE|13|4|comparar_precio|CORRECTO|¿Loto cuesta menos que Onda?|Sí. Loto cuesta $450.000 COP y Onda cuesta $750.000 COP. Son precios de demostración; confirma la disponibilidad con la tienda.
+INDEPENDIENTE|13|5|comparar|PARCIAL|Compara Onda con Loto|Comparación del catálogo de demostración: • Onda: $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. • Loto: $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. Loto cuesta $300.000 COP menos que Onda. memoria RAM: Onda tiene 16 GB y Loto tiene 8 GB. batería: Onda tiene 6000 mAh y Loto tiene 4500 mAh.
+INDEPENDIENTE|13|6|comparar_ordinal|CORRECTO|¿El segundo tiene más RAM que el primero?|No. Loto tiene 8 GB de memoria RAM y Onda tiene 16 GB. La diferencia es 8 GB.
+INDEPENDIENTE|13|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Claro! Cuando quieras, seguimos mirando el catálogo.
+INDEPENDIENTE|14|1|saludo|CORRECTO|Buenas tardes|¡Hola! ¿Buscas un celular, un computador, un accesorio o ayuda con tu compra?
+INDEPENDIENTE|14|2|buscar_celulares|CORRECTO|Quiero ver celulares|Revisé el catálogo de demostración de Celulares y encontré estas opciones: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|14|3|precio_ordinal|CORRECTO|¿Qué precio tiene el segundo?|Pulsar cuesta $600.000 COP en el catálogo de demostración.
+INDEPENDIENTE|14|4|reparacion|CORRECTO|No, quería decir el primero|Loto cuesta $450.000 COP en el catálogo de demostración.
+INDEPENDIENTE|14|5|precio_y_caracteristica|CORRECTO|¿Onda tiene Bluetooth y cuánto cuesta?|La ficha indica que Onda no tiene Bluetooth.  Onda cuesta $750.000 COP en el catálogo de demostración.
+INDEPENDIENTE|14|6|desconocido|DESCONOCIDO_CORRECTO|¿Pulsar incluye Bluetooth?|No puedo confirmar Bluetooth para Pulsar con los datos de la ficha.
+INDEPENDIENTE|14|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+INDEPENDIENTE|15|1|saludo|CORRECTO|Buenas tardes|¡Buenas! Cuéntame qué producto estás buscando y te ayudo a revisar el catálogo.
+INDEPENDIENTE|15|2|buscar_celulares|CORRECTO|Quiero ver celulares|Estas alternativas del catálogo de demostración pueden servirte para Celulares: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|15|3|desconocido|DESCONOCIDO_CORRECTO|¿Tiene Pulsar NFC?|No puedo confirmar NFC para Pulsar con los datos de la ficha.
+INDEPENDIENTE|15|4|desconocido|DESCONOCIDO_CORRECTO|¿Tiene Pulsar Bluetooth?|No puedo confirmar Bluetooth para Pulsar con los datos de la ficha.
+INDEPENDIENTE|15|5|cantidad|CORRECTO|¿Onda cuenta con 256 GB de almacenamiento?|Sí. La ficha de Onda registra 256 GB de almacenamiento.
+INDEPENDIENTE|15|6|cantidad|CORRECTO|¿Qué batería tiene Loto?|La ficha de Loto registra 4500 mAh de batería.
+INDEPENDIENTE|15|7|fuera|PARCIAL|¿Cómo se cocina el arroz?|Puedo seguir revisando celulares. ¿Quieres ajustar el presupuesto, agregar una característica o consultar un producto de la lista?
+INDEPENDIENTE|16|1|saludo|CORRECTO|Buenas tardes|¡Hola! Puedo ayudarte a buscar equipos, comparar opciones o resolver dudas de la tienda. ¿Qué necesitas?
+INDEPENDIENTE|16|2|buscar_celulares|CORRECTO|Quiero ver celulares|Teniendo en cuenta lo que buscas, encontré estas opciones de Celulares en el catálogo de demostración: • Loto — $450.000 COP. 8 GB de RAM. 128 GB de almacenamiento. No incluye NFC. Bluetooth incluido. Batería de 4500 mAh. • Pulsar — $600.000 COP. 12 GB de RAM. 128 GB de almacenamiento. Batería de 5000 mAh. • Onda — $750.000 COP. 16 GB de RAM. 256 GB de almacenamiento. Incluye NFC. Sin Bluetooth. Batería de 6000 mAh. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|16|3|buscar_computadores|CORRECTO|Quiero ver computadores|Estas alternativas del catálogo de demostración pueden servirte para Computadores: • Nimbo — $1.200.000 COP. 8 GB de RAM. SSD de 256 GB. • Atlas — $1.900.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Si me dices tu presupuesto, puedo filtrar la lista. ¿Cuál es tu presupuesto máximo?
+INDEPENDIENTE|16|4|presupuesto|CORRECTO|Tengo hasta 2 millones de pesos|Revisé el catálogo de demostración de Computadores y encontré estas opciones: • Nimbo — $1.200.000 COP. 8 GB de RAM. SSD de 256 GB. • Atlas — $1.900.000 COP. 16 GB de RAM. SSD de 512 GB. Los precios son de muestra; confirma el valor y la disponibilidad con la tienda. Las opciones cumplen el rango de hasta $2.000.000 COP. ¿Quieres comparar dos?
+INDEPENDIENTE|16|5|precio|CORRECTO|¿Qué precio tiene Atlas?|Atlas cuesta $1.900.000 COP en el catálogo de demostración.
+INDEPENDIENTE|16|6|comparar_ram|CORRECTO|¿Nimbo tiene menos RAM que Atlas?|Sí. Nimbo tiene 8 GB de memoria RAM y Atlas tiene 16 GB. La diferencia es 8 GB.
+INDEPENDIENTE|16|7|agradecimiento|CORRECTO|Gracias por la ayuda|¡Con gusto! Aquí estaré si quieres revisar otra opción.
+METRICA|saludo|16|16
+METRICA|buscar_celulares|14|14
+METRICA|precio|8|8
+METRICA|ausencia|2|2
+METRICA|compuesta|2|2
+METRICA|agradecimiento|14|14
+METRICA|fuera|0|4
+METRICA|pendiente|2|2
+METRICA|reanudar|2|2
+METRICA|seleccion_cantidad|2|2
+METRICA|presupuesto|4|4
+METRICA|presupuesto_celulares|2|2
+METRICA|envio_presupuesto|2|2
+METRICA|desconocido|8|8
+METRICA|requisito|2|2
+METRICA|filtrado|2|2
+METRICA|presencia|2|2
+METRICA|precio_y_caracteristica|4|4
+METRICA|comparar_ram|4|4
+METRICA|comparar_precio|2|2
+METRICA|comparar|0|2
+METRICA|comparar_ordinal|2|2
+METRICA|precio_ordinal|2|2
+METRICA|reparacion|2|2
+METRICA|cantidad|4|4
+METRICA|buscar_computadores|2|2
+CLASIFICACION|CORRECTO|96
+CLASIFICACION|PARCIAL|6
+CLASIFICACION|ACLARACION_JUSTIFICADA|2
+CLASIFICACION|DESCONOCIDO_CORRECTO|8
+TIEMPO|consultas=112|catalogo=5|media_ms=8.010290178571427|mediana_ms=5.5719|p95_ms=18.6348
+
