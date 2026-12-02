@@ -125,5 +125,6 @@ class GestorContexto {
         preguntaPendiente = preguntaPendiente
     )
 
+    @Suppress("unused") // Punto de entrada para iniciar un contexto independiente.
     fun iniciarConversacion(conversacionId: String): ContextoChat = ContextoChat(conversacionId = conversacionId)
 }

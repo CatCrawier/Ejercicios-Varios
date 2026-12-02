@@ -328,9 +328,9 @@ private fun Conversacion(
     alBorrarConversacion: (String) -> Unit
 ) {
     val lista = androidx.compose.foundation.lazy.rememberLazyListState()
-    var turnoPorBorrar by remember { mutableStateOf<String?>(null) }
-    var mostrarConversaciones by remember { mutableStateOf(false) }
-    var conversacionPorBorrar by remember { mutableStateOf<com.example.chatbotdowngrade.datos.EntidadConversacion?>(null) }
+    val turnoPorBorrar = remember { mutableStateOf<String?>(null) }
+    val mostrarConversaciones = remember { mutableStateOf(false) }
+    val conversacionPorBorrar = remember { mutableStateOf<com.example.chatbotdowngrade.datos.EntidadConversacion?>(null) }
     LaunchedEffect(mensajes.size) {
         if (mensajes.isNotEmpty()) lista.animateScrollToItem(mensajes.lastIndex)
     }
@@ -344,7 +344,7 @@ private fun Conversacion(
                 style = MaterialTheme.typography.bodySmall
             )
             TextButton(onClick = alNuevaConversacion) { Text("Nueva") }
-            TextButton(onClick = { mostrarConversaciones = true }) { Text("Conversaciones (${conversaciones.size})") }
+            TextButton(onClick = { mostrarConversaciones.value = true }) { Text("Conversaciones (${conversaciones.size})") }
         }
         LazyRow(horizontalArrangement = Arrangement.spacedBy(7.dp), modifier = Modifier.padding(top = 5.dp, bottom = 8.dp)) {
             items(CATEGORIAS) { elemento ->
@@ -356,7 +356,7 @@ private fun Conversacion(
                 BurbujaChat(
                     mensaje = mensaje,
                     alEditar = { alEditarMensaje(mensaje) },
-                    alBorrar = { turnoPorBorrar = mensaje.turnoId }
+                    alBorrar = { turnoPorBorrar.value = mensaje.turnoId }
                 )
             }
         }
@@ -393,22 +393,22 @@ private fun Conversacion(
             }
         }
     }
-    turnoPorBorrar?.let { turnoId ->
+    turnoPorBorrar.value?.let { turnoId ->
         AlertDialog(
-            onDismissRequest = { turnoPorBorrar = null },
+            onDismissRequest = { turnoPorBorrar.value = null },
             title = { Text("Borrar mensaje") },
             text = { Text("Se borrarán tu mensaje y la respuesta asociada. También se quitarán del historial.") },
             confirmButton = {
-                TextButton(onClick = { alBorrarMensaje(turnoId); turnoPorBorrar = null }) {
+                TextButton(onClick = { alBorrarMensaje(turnoId); turnoPorBorrar.value = null }) {
                     Text("Borrar", color = MaterialTheme.colorScheme.error)
                 }
             },
-            dismissButton = { TextButton(onClick = { turnoPorBorrar = null }) { Text("Cancelar") } }
+            dismissButton = { TextButton(onClick = { turnoPorBorrar.value = null }) { Text("Cancelar") } }
         )
     }
-    if (mostrarConversaciones) {
+    if (mostrarConversaciones.value) {
         AlertDialog(
-            onDismissRequest = { mostrarConversaciones = false },
+            onDismissRequest = { mostrarConversaciones.value = false },
             title = { Text("Conversaciones guardadas") },
             text = {
                 if (conversaciones.isEmpty()) {
@@ -419,7 +419,7 @@ private fun Conversacion(
                             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                                 TextButton(
                                     onClick = {
-                                        mostrarConversaciones = false
+                                        mostrarConversaciones.value = false
                                         alAbrirConversacion(conversacion.id)
                                     },
                                     modifier = Modifier.weight(1f)
@@ -430,28 +430,28 @@ private fun Conversacion(
                                         overflow = TextOverflow.Ellipsis
                                     )
                                 }
-                                TextButton(onClick = { conversacionPorBorrar = conversacion }) { Text("Borrar") }
+                                TextButton(onClick = { conversacionPorBorrar.value = conversacion }) { Text("Borrar") }
                             }
                         }
                     }
                 }
             },
-            confirmButton = { TextButton(onClick = { mostrarConversaciones = false }) { Text("Cerrar") } }
+            confirmButton = { TextButton(onClick = { mostrarConversaciones.value = false }) { Text("Cerrar") } }
         )
     }
-    conversacionPorBorrar?.let { conversacion ->
+    conversacionPorBorrar.value?.let { conversacion ->
         AlertDialog(
-            onDismissRequest = { conversacionPorBorrar = null },
+            onDismissRequest = { conversacionPorBorrar.value = null },
             title = { Text("Borrar conversación") },
             text = { Text("Se borrará esta conversación y sus consultas asociadas del historial.") },
             confirmButton = {
                 TextButton(onClick = {
                     alBorrarConversacion(conversacion.id)
-                    conversacionPorBorrar = null
-                    if (conversacion.id == conversacionId) mostrarConversaciones = false
+                    conversacionPorBorrar.value = null
+                    if (conversacion.id == conversacionId) mostrarConversaciones.value = false
                 }) { Text("Borrar") }
             },
-            dismissButton = { TextButton(onClick = { conversacionPorBorrar = null }) { Text("Cancelar") } }
+            dismissButton = { TextButton(onClick = { conversacionPorBorrar.value = null }) { Text("Cancelar") } }
         )
     }
 }
@@ -521,7 +521,7 @@ private fun Administracion(
 ) {
     var mostrarEditor by remember { mutableStateOf(false) }
     var preguntaEditada by remember { mutableStateOf<PreguntaConRespuestas?>(null) }
-    var eliminar by remember { mutableStateOf<PreguntaConRespuestas?>(null) }
+    val eliminar = remember { mutableStateOf<PreguntaConRespuestas?>(null) }
     var versionEditor by remember { mutableIntStateOf(0) }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 18.dp)) {
         Text("Administra las respuestas que usa TecnoBot para orientar a tus clientes.", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
@@ -556,21 +556,21 @@ private fun Administracion(
                     Text(respuesta, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall, maxLines = 3, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
                     Row(horizontalArrangement = Arrangement.End, modifier = Modifier.fillMaxWidth()) {
                         TextButton(onClick = { preguntaEditada = registro; mostrarEditor = true; versionEditor++ }) { Text("Editar") }
-                        TextButton(onClick = { eliminar = registro }) { Text("Eliminar", color = MaterialTheme.colorScheme.error) }
+                        TextButton(onClick = { eliminar.value = registro }) { Text("Eliminar", color = MaterialTheme.colorScheme.error) }
                     }
                 }
             }
         }
     }
-    eliminar?.let { seleccionado ->
+    eliminar.value?.let { seleccionado ->
         AlertDialog(
-            onDismissRequest = { eliminar = null },
+            onDismissRequest = { eliminar.value = null },
             title = { Text("Eliminar pregunta") },
             text = { Text("La pregunta y su respuesta se quitarán de la base de conocimiento.") },
             confirmButton = {
-                TextButton(onClick = { alEliminar(seleccionado.pregunta.id); eliminar = null }) { Text("Eliminar", color = MaterialTheme.colorScheme.error) }
+                TextButton(onClick = { alEliminar(seleccionado.pregunta.id); eliminar.value = null }) { Text("Eliminar", color = MaterialTheme.colorScheme.error) }
             },
-            dismissButton = { TextButton(onClick = { eliminar = null }) { Text("Cancelar") } }
+            dismissButton = { TextButton(onClick = { eliminar.value = null }) { Text("Cancelar") } }
         )
     }
 }
@@ -624,7 +624,7 @@ private fun EditorFaq(
 
 @Composable
 private fun Ajustes(consultas: Int, alVaciarHistorial: () -> Unit) {
-    var confirmarLimpieza by remember { mutableStateOf(false) }
+    val confirmarLimpieza = remember { mutableStateOf(false) }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 18.dp)) {
         Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF101D35)), shape = RoundedCornerShape(22.dp), modifier = Modifier.fillMaxWidth()) {
             Column(Modifier.padding(20.dp)) {
@@ -644,16 +644,16 @@ private fun Ajustes(consultas: Int, alVaciarHistorial: () -> Unit) {
         }
         Text("Privacidad", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 20.dp))
         Text("Las preguntas y la base de conocimiento se guardan localmente en el dispositivo. Evita escribir contraseñas o datos de pago en el chat.", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 5.dp))
-        OutlinedButton(onClick = { confirmarLimpieza = true }, modifier = Modifier.fillMaxWidth().padding(top = 16.dp)) { Text("Borrar historial de consultas") }
+        OutlinedButton(onClick = { confirmarLimpieza.value = true }, modifier = Modifier.fillMaxWidth().padding(top = 16.dp)) { Text("Borrar historial de consultas") }
         Text("El catálogo y sus precios son de demostración. Actualízalos con los productos y precios reales de la tienda.", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(top = 8.dp, bottom = 20.dp))
     }
-    if (confirmarLimpieza) {
+    if (confirmarLimpieza.value) {
         AlertDialog(
-            onDismissRequest = { confirmarLimpieza = false },
+            onDismissRequest = { confirmarLimpieza.value = false },
             title = { Text("Borrar historial") },
             text = { Text("Se eliminarán las consultas guardadas. Esta acción no cambia las preguntas de la tienda.") },
-            confirmButton = { TextButton(onClick = { alVaciarHistorial(); confirmarLimpieza = false }) { Text("Borrar") } },
-            dismissButton = { TextButton(onClick = { confirmarLimpieza = false }) { Text("Cancelar") } }
+            confirmButton = { TextButton(onClick = { alVaciarHistorial(); confirmarLimpieza.value = false }) { Text("Borrar") } },
+            dismissButton = { TextButton(onClick = { confirmarLimpieza.value = false }) { Text("Cancelar") } }
         )
     }
 }

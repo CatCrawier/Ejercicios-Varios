@@ -541,6 +541,7 @@ class GestorDialogo(
     }
 
     /** Reconstruye la conversación activa después de una edición con los intercambios recibidos. */
+    @Suppress("unused") // API para reconstruir el contexto a partir de turnos existentes.
     fun reconstruirContexto(
         exchanges: List<IntercambioConversacion>,
         productos: List<ProductoCatalogo>,

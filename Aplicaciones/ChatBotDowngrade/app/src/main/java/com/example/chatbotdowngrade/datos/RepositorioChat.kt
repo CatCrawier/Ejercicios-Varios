@@ -48,6 +48,7 @@ class RepositorioChat(private val dao: DaoChatBot) {
         }
     }
 
+    @Suppress("unused") // API de integración para administrar especificaciones del catálogo.
     suspend fun guardarEspecificacion(especificacion: EntidadEspecificacionProducto): Long {
         require(especificacion.caracteristica in VocabularioCaracteristicas.definiciones || especificacion.caracteristica == "ram_virtual")
         require(especificacion.estado in EstadoEspecificacion.entries.map { it.name })
@@ -98,6 +99,7 @@ class RepositorioChat(private val dao: DaoChatBot) {
         return conversacion
     }
 
+    @Suppress("unused") // API para guardar un turno individual.
     suspend fun guardarTurnoConversacion(
         conversacionId: String,
         turnoId: String,
@@ -122,6 +124,7 @@ class RepositorioChat(private val dao: DaoChatBot) {
     }
 
     /** Guarda juntos el turno visible y su entrada en el historial si la conversación todavía existe. */
+    @Suppress("unused")
     suspend fun guardarIntercambio(
         conversacionId: String,
         turnoId: String,
@@ -153,6 +156,7 @@ class RepositorioChat(private val dao: DaoChatBot) {
         turnoPorEliminar
     )
 
+    @Suppress("unused") // API para eliminar un turno individual de forma segura.
     suspend fun eliminarTurnoConversacion(conversacionId: String, turnoId: String) =
         dao.eliminarTurnoSeguro(conversacionId, turnoId)
 
@@ -160,6 +164,7 @@ class RepositorioChat(private val dao: DaoChatBot) {
         dao.eliminarConversacionSegura(conversacionId)
     }
 
+    @Suppress("unused") // API para registrar una consulta directamente.
     suspend fun registrarConsulta(consulta: EntidadConsulta): Long = dao.registrarConsulta(consulta)
     suspend fun vaciarHistorial() = dao.vaciarHistorialSeguro()
     suspend fun guardarFaq(id: Long?, categoria: String, pregunta: String, respuesta: String, palabrasClave: String) =
